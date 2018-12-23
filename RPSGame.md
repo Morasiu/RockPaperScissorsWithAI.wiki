@@ -10,7 +10,7 @@ public class RPSGame
 
 ### Score
 
-Returns current game Score. See [Score](./Score.md) class for more information.
+Returns current game Score. See [Score](Score) class for more information.
 
 ```cs
 public Score Score { get; }
@@ -18,7 +18,7 @@ public Score Score { get; }
 
 ### Rounds
 
-Returns list of all rounds. See [Round](./Round.md) for more information.
+Returns list of all rounds. See [Round](Round) for more information.
 
 ```cs
 public List<Round> Rounds { get; }
@@ -26,7 +26,7 @@ public List<Round> Rounds { get; }
 
 ### CurrentRound
 
-Returns current round. See [Round](./Round.md) for more information.
+Returns current round. See [Round](Round) for more information.
 
 ```cs
 public Round CurrentRound { get; }
@@ -42,7 +42,7 @@ public bool IsGameOver { get;}
 
 ### Winner
 
-Returns winner of current game. If game is still in progress, then returns `null`. See [Player](./Player.md) enum for information.
+Returns winner of current game. If game is still in progress, then returns `null`. See [Player](Player) enum for information.
 
 ```cs
 public Player Winner.
@@ -52,7 +52,7 @@ public Player Winner.
 
 ### GetComputerPick
 
-Generate computer pick based on [algoritm](./AI_Algoritm.md). Also see [Pick](./Pick.md) enum for more information.
+Generate computer pick based on [algoritm](AI_Algoritm). Also see [Pick](Pick) enum for more information.
 
 ```cs
 public Pick GetComputerPick(Pick playerPick)
@@ -60,12 +60,12 @@ public Pick GetComputerPick(Pick playerPick)
 
 #### Paramters
 
-*`playerPick`* [`Pick`](./Pick.md)
+*`playerPick`* [`Pick`](Pick)
 
 Input player pick.
 
 #### Returns
 
-[`Pick`](./Pick.md)
+[`Pick`](Pick)
 
-Pick choosen by computer based on [algoritm](./AI_Algoritm.md).
+Pick choosen by computer based on [algoritm](AI_Algoritm).

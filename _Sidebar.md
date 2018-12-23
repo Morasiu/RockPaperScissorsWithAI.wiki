@@ -1,6 +1,6 @@
 * [Home](./Home.md)
 * Algorytm
 * API
-  * [RPSGame](./RPSGame.md)
+  * [RPSGame](RPSGame)
   * [Pick](Pick)
 * GUI
