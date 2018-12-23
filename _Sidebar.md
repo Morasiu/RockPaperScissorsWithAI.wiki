@@ -1,4 +1,6 @@
-* [Home](https://github.com/Morasiu/RockPaperScissorsWithAI/wiki)
+* [Home](./Home.md)
+* Algorytm
 * API
-  * RPSGame
+  * [RPSGame](./RPSGame.md)
+  * [Pick](./Pick.md)
 * GUI
