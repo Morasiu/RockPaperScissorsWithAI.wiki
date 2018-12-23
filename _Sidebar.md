@@ -2,5 +2,5 @@
 * Algorytm
 * API
   * [RPSGame](./RPSGame.md)
-  * [Pick](./Pick.md)
+  * [Pick](Pick)
 * GUI
