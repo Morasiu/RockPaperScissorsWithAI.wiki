@@ -52,7 +52,7 @@ public Player Winner.
 
 ### GetComputerPick
 
-Generate computer pick based on [algoritm](AI_Algoritm). Also see [Pick](Pick) enum for more information.
+Generate computer pick based on [algorithm](AI_Algorithm). Also see [Pick](Pick) enum for more information.
 
 ```cs
 public Pick GetComputerPick(Pick playerPick)
@@ -68,4 +68,4 @@ Input player pick.
 
 [`Pick`](Pick)
 
-Pick choosen by computer based on [algoritm](AI_Algoritm).
+Pick choosen by computer based on [algorithm](AI_Algorithm).
