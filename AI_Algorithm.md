@@ -34,7 +34,7 @@ It's simple algorithm based on *World Rock Paper Scissors Championship* and some
 3. What is numbers of picks aren't equal? Let's say player picks look like:
    * `Rock` - 2 times
    * `Paper` - 1 time
-   * `Scissors` - 0 times
+   * `Scissors` - 0 times   
     
     Let's look at pick with the smallest number of picked times. It will be the most likely pick, that opponent will choose. So... Let's counter that. In this example counter for `Scissors` is `Rock`, so we will probably win again.
     <br><br>
