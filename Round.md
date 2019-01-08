@@ -23,3 +23,11 @@ Represents computer pick. See [Pick](Pick) enum for more information.
 ```cs
 public Pick ComputerPick { get; set; }
 ```
+
+### Winner
+
+Represents winner of this round. See [Player](Player) for more information.
+
+```cs
+public Player Winner { get; }
+```
