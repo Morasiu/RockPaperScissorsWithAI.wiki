@@ -21,7 +21,7 @@ public Score Score { get; }
 Returns list of all rounds. See [Round](Round) for more information.
 
 ```cs
-public List<Round> Rounds { get; }
+public IReadOnlyList<Round> Rounds { get; }
 ```
 
 ### CurrentRound
